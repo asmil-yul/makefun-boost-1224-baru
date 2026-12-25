@@ -25,4 +25,4 @@ if (new Set(posts).size !== posts.length) throw new Error("duplicate post urls")
 mkdirSync(OUTPUT_DIR, { recursive: true });
 copyFileSync(join(BOT_DIR, "POSTS.json"), join(OUTPUT_DIR, "POSTS.json"));
 for (const url of posts) console.log(`quote ${url}`);
-console.log(`boost-1224-baru: ${posts.length} quote posts OK baru-final-submit, play code makefun-beach-mango-hill`);
+console.log(`boost-1224-baru: ${posts.length} quote posts OK baru-owner-submit, play code makefun-beach-mango-hill`);
