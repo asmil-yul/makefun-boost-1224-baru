@@ -1,6 +1,8 @@
 # Boost 1224 — fresh entry
 
-[![make.fun](https://img.shields.io/badge/make.fun-boost--x--daily--20261224--2000-blue)](https://make.fun/bounty/boost-x-daily-20261224-2000)
+[![make.fun · boost-x-daily-20261224-2000](https://make.fun/badge/boost-x-daily-20261224-2000.svg)](https://make.fun/bounty/boost-x-daily-20261224-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261224-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261224-2000/asmil-yul/makefun-boost-1224-baru/rank.svg)](https://make.fun/bounty/boost-x-daily-20261224-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261224-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261224-2000/asmil-yul/makefun-boost-1224-baru/reward.svg)](https://make.fun/bounty/boost-x-daily-20261224-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261224-2000)
 
 Entry for the make.fun Boost X daily edition `boost-x-daily-20261224-2000`
 ($100 pool, 50 paid places, free entry, closes 26 Dec 2026 03:00 WIB).
